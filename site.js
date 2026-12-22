@@ -1,5 +1,4 @@
-// Small bits of interactivity: mobile menu, sliders, the full-screen image viewer,
-// and pre-filling the contact form subject from a shop link.
+// Small bits of interactivity: mobile menu, sliders and the full-screen image viewer.
 (function () {
   // mobile menu
   var toggle = document.querySelector('.menu-toggle');
@@ -56,9 +55,4 @@
     if (e.key === 'ArrowLeft') show(current - 1);
     if (e.key === 'ArrowRight') show(current + 1);
   });
-
-  // contact form: ?subject=... from the shop's "Order this print" button
-  var subj = document.getElementById('subject');
-  var m = location.search.match(/[?&]subject=([^&]*)/);
-  if (subj && m) subj.value = 'Print order: ' + decodeURIComponent(m[1].replace(/\+/g, ' '));
 })();

@@ -98,17 +98,6 @@ main { max-width: var(--page); margin: 0 auto; padding: 90px 20px 60px; min-heig
 .press-item img { height: 236px; width: auto; transition: opacity .2s; }
 .press-item:hover img { opacity: .8; }
 
-/* ---------- shop ---------- */
-.shop-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 50px 20px; }
-.product { margin: 0; }
-.pimg { display: block; position: relative; aspect-ratio: 1; }
-.pimg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity .3s; }
-.pimg .alt { opacity: 0; }
-.product .lb-item { width: 100%; display: block; }
-.product .lb-item:hover .alt { opacity: 1; }
-.product figcaption { font-size: 14px; margin-top: 14px; display: flex; flex-direction: column; gap: 4px; }
-.product .price { font-size: 13px; }
-
 /* ---------- contact ---------- */
 .contact { max-width: 690px; margin: 0 auto 120px; }
 .small-head, .contact h2 { font-size: 15px; font-weight: 400; text-align: center; margin: 0 0 40px; }
@@ -157,7 +146,6 @@ main { max-width: var(--page); margin: 0 auto; padding: 90px 20px 60px; min-heig
   nav .sub a { text-align: left; }
   main { padding-top: 40px; }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 40px 20px; padding: 0; }
-  .shop-grid { grid-template-columns: repeat(2, 1fr); }
   .about { grid-template-columns: 1fr; padding: 0; }
   .about .cv { text-align: left; margin-top: 24px; }
   .track { height: min(var(--h), 60vw); }
