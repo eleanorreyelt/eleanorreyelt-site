@@ -142,3 +142,4 @@ images/shop/my-blooming-self-print.jpg	https://static.wixstatic.com/media/dd8cbd
 images/shop/my-blooming-self-print-alt.jpg	https://static.wixstatic.com/media/dd8cbd_c12cddb823a447aa9a82613c4d4bee3a~mv2.jpeg/v1/fit/w_1200,h_1200,q_90/my-blooming-self-print-alt.jpg
 images/shop/big-girl-wheels-print.jpg	https://static.wixstatic.com/media/dd8cbd_98329628a2b948b48e29e410aac618c3~mv2.jpeg/v1/fit/w_1200,h_1200,q_90/big-girl-wheels-print.jpg
 images/shop/big-girl-wheels-print-alt.jpg	https://static.wixstatic.com/media/dd8cbd_9cd4793625434909beff62a5142606c4~mv2.jpeg/v1/fit/w_1200,h_1200,q_90/big-girl-wheels-print-alt.jpg
+images/paintings/beach-babe.jpg	https://static.wixstatic.com/media/dd8cbd_2295bac4b1de4141a1e6b2ec6abb14a6~mv2.jpg/v1/fit/w_2000,h_2000,q_90/beach-babe.jpg

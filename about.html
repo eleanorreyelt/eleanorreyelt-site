@@ -15,10 +15,10 @@
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
   <a class="logo" href="index.html">ELEANOR REYELT</a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
   <nav id="nav" aria-label="Main">
     <ul>
-      <li class="has-sub"><a href="paintings.html">PORTFOLIO</a>
+      <li class="has-sub"><button class="sub-toggle" aria-expanded="false">PORTFOLIO</button>
         <ul class="sub">
           <li><a href="paintings.html">PAINTINGS</a></li>
           <li><a href="textiles.html">TEXTILES</a></li>
@@ -26,7 +26,7 @@
           <li><a href="print.html">PRINT + PATTERN</a></li>
         </ul>
       </li>
-      <li class="has-sub"><a href="about.html" class="active">ABOUT</a>
+      <li class="has-sub"><a href="about.html" class="active">ABOUT</a><button class="sub-toggle sub-arrow" aria-expanded="false" aria-label="More ABOUT pages"></button>
         <ul class="sub">
           <li><a href="press.html">PRESS</a></li>
         </ul>
@@ -35,7 +35,7 @@
     </ul>
   </nav>
 </header>
-<main id="main">
+<main id="main" class="page-about">
 <div class="about">
   <img src="images/about/eleanor-reyelt.png" alt="Portrait of Eleanor Reyelt" width="640" height="640">
   <div>
@@ -46,11 +46,13 @@
 </div>
 </main>
 <footer class="site-footer"><a href="https://www.instagram.com/eleanorreyelt/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/in/eleanor-reyelt-bb880026a/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h3.6v11H4zM5.8 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM9.8 9h3.4v1.5h.1c.5-.9 1.7-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.4V20h-3.6v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H9.8z"/></svg></a><a href="https://www.youtube.com/channel/UCL2uv0i-0jcG_LtgolWA8yA" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 7.2a3 3 0 0 0-2.1-2.1C18 4.6 12 4.6 12 4.6s-6 0-7.9.5A3 3 0 0 0 2 7.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 16.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8zM10 15.1V8.9l5.2 3.1z"/></svg></a></footer>
-<div class="lightbox" hidden>
-  <button class="lb-close" aria-label="Close">&times;</button>
-  <button class="lb-prev" aria-label="Previous">&#8249;</button>
-  <div class="lb-inner"><div class="lb-media"></div><div class="lb-text"></div></div>
-  <button class="lb-next" aria-label="Next">&#8250;</button>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged view" hidden>
+  <button class="lb-expand" aria-label="Open in fullscreen"></button>
+  <button class="lb-close" aria-label="Close"></button>
+  <button class="lb-prev" aria-label="Previous item"></button>
+  <div class="lb-media"></div>
+  <div class="lb-text"></div>
+  <button class="lb-next" aria-label="Next item"></button>
 </div>
 <script src="site.js"></script>
 </body>

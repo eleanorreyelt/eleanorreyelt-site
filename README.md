@@ -8,11 +8,11 @@ Eleanor Reyelt's portfolio website: plain HTML and CSS, hosted free on GitHub Pa
 |---|---|
 | `index.html` | Home page |
 | `paintings.html`, `textiles.html` | Grid galleries. Click a picture to see it large with its details. |
-| `installation.html`, `print.html` | Side-scrolling galleries, one row per project. |
+| `installation.html`, `print.html` | Side-scrolling galleries, one row per project. Each row repeats forever, like it did on Wix. |
 | `about.html`, `press.html`, `contact.html` | The other pages. |
 | `style.css` | All the colors, fonts and spacing. The pink is `--pink: #ff78aa` at the top. |
-| `site.js` | Menu on phones, sliders, the big-picture viewer. You shouldn't need to touch it. |
-| `images/`, `video/`, `files/` | Pictures, videos and PDFs. |
+| `site.js` | Menus, sliders, videos, the big-picture viewer and the contact forms. You shouldn't need to touch it. |
+| `images/`, `video/`, `files/` | Pictures, videos and PDFs. `video/preview/` holds the smaller silent copies that play in the page; clicking one opens the full video with sound. |
 | `assets-to-download.txt` | The list used to copy files over from Wix (one time only). |
 
 ## Editing a page
