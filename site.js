@@ -1,4 +1,4 @@
-// The site's moving parts: menus, sliders, videos, the big-picture viewer and the contact forms.
+// The site's moving parts: menus, sliders, videos, the big-picture viewer and the contact form.
 (function () {
   var all = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
@@ -197,7 +197,7 @@
     return i >= 0;
   });
 
-  // ---------- contact forms: send without leaving the page ----------
+  // ---------- contact form: send without leaving the page ----------
   all('.form').forEach(function (form) {
     var status = form.querySelector('.form-status'), btn = form.querySelector('.btn');
     form.addEventListener('submit', function (e) {

@@ -11,7 +11,7 @@ Eleanor Reyelt's portfolio website: plain HTML and CSS, hosted free on GitHub Pa
 | `installation.html`, `print.html` | Side-scrolling galleries, one row per project. Each row repeats forever, like it did on Wix. |
 | `about.html`, `press.html`, `contact.html` | The other pages. |
 | `style.css` | All the colors, fonts and spacing. The pink is `--pink: #ff78aa` at the top. |
-| `site.js` | Menus, sliders, videos, the big-picture viewer and the contact forms. You shouldn't need to touch it. |
+| `site.js` | Menus, sliders, videos, the big-picture viewer and the contact form. You shouldn't need to touch it. |
 | `images/`, `video/`, `files/` | Pictures, videos and PDFs. `video/preview/` holds the smaller silent copies that play in the page; clicking one opens the full video with sound. |
 | `assets-to-download.txt` | The list used to copy files over from Wix (one time only). |
 
@@ -23,7 +23,7 @@ Open the `.html` file on GitHub, click the pencil icon, change the text, then cl
 
 ## Things still to set up
 
-1. **Contact form and mailing list.** GitHub Pages can't send email by itself. Make a free account at formspree.io, create a form, and replace `YOUR_FORM_ID` in `contact.html` (it appears twice) with the id Formspree gives you. Messages will then arrive in your email.
+1. **Contact form.** GitHub Pages can't send email by itself. Make a free account at formspree.io, create a form, and replace `YOUR_FORM_ID` in `contact.html` with the id Formspree gives you. Messages will then arrive in your email.
 2. **Your domain.** Once the site looks right on GitHub, eleanorreyelt.com can be pointed at it (Settings → Pages → Custom domain, plus a DNS change where the domain is registered).
 
 > Note: the older **Import from Figma** workflow in the Actions tab is from an earlier experiment. Running it would copy the Figma version's files on top of this site, so leave it alone (or delete `.github/workflows/import-from-figma.yml`).
