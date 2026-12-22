@@ -108,6 +108,7 @@ main { max-width: var(--page); margin: 0 auto; padding: 0 20px 60px; min-height:
 .press-item img { height: 236px; width: auto; }
 
 /* ---------- contact ---------- */
+.page-contact { padding-top: 69px; }
 .contact { max-width: 690px; margin: 0 auto 120px; }
 .small-head, .contact h2 { font-size: 15px; font-weight: 400; text-align: center; margin: 0 0 40px; }
 .newsletter h2 { font-size: 24px; margin-bottom: 20px; }
@@ -213,6 +214,7 @@ main { max-width: var(--page); margin: 0 auto; padding: 0 20px 60px; min-height:
   .press-row, .press-year + .press-year .press-row { flex-direction: column; align-items: center; gap: 14px; }
   .press-item img { height: calc(163 * var(--u)); }
 
+  .page-contact { padding-top: 0; }
   .contact { margin-bottom: 70px; }
   .small-head { margin-bottom: 20px; font-size: 14px; }
   .form .row { flex-direction: column; gap: 0; }
