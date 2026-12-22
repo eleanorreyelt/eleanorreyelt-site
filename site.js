@@ -95,10 +95,17 @@
   var pageTitle = document.title, pageName = pageTitle.split(' | ')[0];
   var items = [], current = 0, lastFocus = null;
 
-  // Each picture gets its own address, e.g. paintings.html?item=beach-babe
+  // Each picture gets its own address: painting/beach-babe, textile/lolly, or print.html?item=... in the rows.
+  // The <base> keeps the page's own files and links working while the address bar shows a picture's address.
+  var home = location.href.split(/[?#]/)[0], folder = '';
+  var base = document.createElement('base');
+  base.href = home;
+  document.head.appendChild(base);
   function idOf(it) { return (it.dataset.full || it.dataset.video).split('/').pop().replace(/\.\w+$/, ''); }
   function setAddress(id) {
-    try { history.replaceState(null, '', location.pathname + (id ? '?item=' + encodeURIComponent(id) : '')); } catch (e) {}
+    var name = encodeURIComponent(id);
+    var url = !id ? home : folder ? new URL(folder + '/' + name, home).href : home + '?item=' + name;
+    try { history.replaceState(null, '', url); } catch (e) {}
   }
   function show(i) {
     current = i;
@@ -129,6 +136,7 @@
   function open(gallery, i) {
     lastFocus = document.activeElement;
     items = all('.lb-item:not([aria-hidden])', gallery);
+    folder = gallery.dataset.path || '';
     lb.hidden = false;
     document.body.style.overflow = 'hidden';
     visible.forEach(function (v) { v.pause(); });
